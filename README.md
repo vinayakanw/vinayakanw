@@ -42,7 +42,7 @@ AI coding tools let anyone ship an app in a day, but nobody watches it after lau
 
 | Project | Description |
 |:--|:--|
-| **ರಕ್ಷಾ ವ್ಯೂಹ · Raksha-Vyuh** | AI-assisted cybersecurity platform that identifies phishing attempts and online threats, analyzes suspicious activity, and routes alerts to relevant people, including guardians. |
+| **ಕಾವಲು ಕೋಟೆ · Kavalu-Kote** | AI-assisted cybersecurity platform that identifies phishing attempts and online threats, analyzes suspicious activity, and routes alerts to relevant people, including guardians. |
 | **ಮಾತಕ್ಷರ · Mattakshara** | Voice-first conversational assistant (in progress) that lets you speak or upload audio, ask questions in your preferred language, and receive useful responses or reports. |
 | **ಜಾಣತನ · Jaanatana** | Intelligent digital solutions (in progress) that explore practical problem-solving through a thoughtful, useful digital experience. |
 
