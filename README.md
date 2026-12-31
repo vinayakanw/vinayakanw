@@ -41,7 +41,7 @@ AI coding tools let anyone ship an app in a day, but nobody watches it after lau
  
 | Part | What it does | Status |
 |:--|:--|:--|
-| [**Security Engine**](https://github.com/vinayakanw/vnw_kavalu_security_engine) | Scans a live web page for injection flaws, TLS and header problems, risky cookie and CORS settings, and exposed files like `.env` and `.git`. Produces an evidence-backed report with fixes. | ✅ Built |
+| [**Security Engine**](https://github.com/vinayakanw/vnw_kavalu_security_engine) | Scans a live web page for injection flaws, TLS and header problems, risky cookie and CORS settings, and exposed files like `.env` and `.git`. Produces an evidence-backed report with fixes. | ✅ Live |
 | **Security Agent** | Reads logs and API calls, finds attack patterns, and explains each incident in plain language. | 🗓️ Planned |
 | **Skill** | A one-command install that adds both to a coding agent. A human approves every change. | 🗓️ Planned |
  
