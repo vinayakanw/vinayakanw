@@ -6,7 +6,7 @@
  
 I build web apps, then try to break them.
  
-[Portfolio ↗](https://www.nayaka100.in/) &nbsp;|&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/vinayaka-n-walishettar/) &nbsp;|&nbsp; [Kavalu Labs ↗](https://kavalu-labs.nayaka100.in/) &nbsp;|&nbsp; [Email ↗](mailto:vinayakanw@gmail.com)
+[Portfolio ↗](https://www.nayaka100.in/) &nbsp;|&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/vinayaka-n-walishettar/) &nbsp;|&nbsp; [Kavalu Labs ↗](https://kavalu-labs.nayaka100.in/) &nbsp;|&nbsp; [Email](mailto:vinayakanw@gmail.com)
  
 </div>
  
